@@ -162,7 +162,7 @@ export const ABOUT_SECTIONS: CopySection[] = [
     heading: "What you can do with this site",
     paragraphs: [
       "Read the research roundups and the practical articles on drinking water, cookware, food packaging, textiles, and personal care. Then use the non-toxic products directory. Most listings open Amazon. iSpring and Purewell listings also include a direct brand link. The directory covers cookware, water filtration, an air purifier, personal care, food storage, textiles, and cleaning.",
-      "The site is operated by FortuneCreations, LLC.",
+      "This site is operated by FortuneCreations, LLC, which also publishes [PhysicalTherapyGPT.com](https://physicaltherapygpt.com), free educational physical therapy exercise guides.",
     ],
   },
 ];
